@@ -1,0 +1,2 @@
+# Customer-Financial-Analytics-and-Insights-Dashboard
+This analysis aims at giving insights into customer transactions, behavior and a lot more. This analysis is done in python and power Bi. This is a synthetic data generated in Mockaroo for the purpose of sharing my Data cleaning, exploratory and analytical skills. I used markdown to make the work readable and easy for non technical persons. Thanks
